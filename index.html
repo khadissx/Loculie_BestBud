@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Loculie – A Little Friend, Always Nearby</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9z' fill='%23d49a2a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- icon library -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9z"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></symbol>
+<symbol id="i-breath" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="10"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-eyes" viewBox="0 0 24 24"><path d="M2 12c3.5-5.5 16.5-5.5 20 0-3.5 5.5-16.5 5.5-20 0z"/><circle cx="12" cy="12" r="2.6"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+<symbol id="i-chip" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+<symbol id="cat-base" viewBox="0 0 200 200">
+<path d="M50 78L56 28L92 56ZM150 78L144 28L108 56Z" fill="#f3c9a0" stroke="#3d2f2a" stroke-width="4" stroke-linejoin="round"/>
+<path d="M62 62L64 42L78 54ZM138 62L136 42L122 54Z" fill="#eeb0bc"/>
+<ellipse cx="100" cy="108" rx="64" ry="54" fill="#f3c9a0" stroke="#3d2f2a" stroke-width="4"/>
+<path d="M100 56v13M87 58l3 11M113 58l-3 11" stroke="#d49a2a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="64" cy="120" r="9" fill="#eeb0bc" opacity=".65"/><circle cx="136" cy="120" r="9" fill="#eeb0bc" opacity=".65"/>
+<path d="M92 112h16l-8 9z" fill="#e48fa0" stroke="#3d2f2a" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M38 108L10 100M38 118L10 122M162 108L190 100M162 118L190 122" stroke="#a07a62" stroke-width="2.5" stroke-linecap="round"/>
+</symbol>
+</svg>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#home" data-go="home" data-jump="top"><svg class="ic a-twinkle"><use href="#i-star"/></svg> Loculie</a>
+    <div class="links">
+      <a href="#home" data-go="home" data-jump="top">Home</a>
+      <a href="#who" data-go="home" data-jump="who">Our Story</a>
+      <a href="#product" data-go="home" data-jump="product">Your Lieli</a>
+      <a href="#contact" data-go="home" data-jump="contact">Contact</a>
+      <button class="theme" id="theme" type="button" aria-label="Switch between light and dark mode">
+        <svg class="ic t-sun a-spin"><use href="#i-sun"/></svg><svg class="ic t-moon a-float"><use href="#i-moon"/></svg>
+        <span id="theme-label">Dark Mode</span>
+      </button>
+      <a class="btn sm" href="#shop" data-go="shop">Buy Your Lieli</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================ HOME ============================ -->
+<main id="v-home" class="view on">
+
+  <section class="hero" id="top">
+    <span class="fly" style="--x:12%;--y:22%;--d:5s"></span><span class="fly" style="--x:84%;--y:18%;--d:7s"></span>
+    <span class="fly" style="--x:22%;--y:70%;--d:6s"></span><span class="fly" style="--x:76%;--y:64%;--d:8s"></span>
+    <span class="fly" style="--x:50%;--y:8%;--d:9s"></span>
+    <div class="wrap hero-split">
+
+  <!-- LEFT: image (if you already swapped in your own <img>, keep your line instead of this div) -->
+  <div class="ph arch">IMAGE 1 · Hero<small>Loculie render / photo<br>(arched “storybook window”, ≈ 680×800)</small></div>
+
+  <!-- RIGHT: story -->
+  <div class="hero-copy">
+    <span class="script">Once Upon a Quiet Moment…</span>
+    <h1>A Tiny Friend With a Very Big Heart</h1>
+    <p class="lead">Somewhere between the hum of a busy day and the hush of bedtime, a little light begins to glow. That is your Lieli: a pocket-sized companion who whispers kind words, breathes slowly beside you when your thoughts feel loud, and gently reminds you to sip your water and take your medicine.</p>
+
+    <ul class="hero-points">
+      <li><svg class="ic a-twinkle" style="color:var(--mustard)"><use href="#i-star"/></svg>Kind words, whispered just when you need them</li>
+      <li><svg class="ic a-breathe" style="color:var(--spring)"><use href="#i-breath"/></svg>Slow, calming breaths, shared together</li>
+      <li><svg class="ic a-tick" style="color:var(--blossom)"><use href="#i-clock"/></svg>Tiny reminders that never nag</li>
+    </ul>
+
+    <div class="btns">
+      <a class="btn warm" href="#shop" data-go="shop"><svg class="ic a-pulse"><use href="#i-heart"/></svg> Buy Your Lieli</a>
+      <a class="btn ghost" href="#product" data-go="home" data-jump="product"><svg class="ic a-twinkle"><use href="#i-star"/></svg> Meet Your Lieli</a>
+    </div>
+  </div>
+
+</div>
+  </section>
+
+  <section class="pat-sec" id="who">
+    <div class="wrap">
+      <div class="split">
+        <!-- IMAGE 2 – team photo -->
+        <img src="assets/images/LoculieB.png" alt="The PocketPal team" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px">
+        <div>
+          <span class="script">Who We Are</span>
+          <h2>Five Engineers With a Soft Spot for Small Things</h2>
+          <p>We are mechatronics students from DE-45 at NUST CEME. For our Artificial Intelligence course (EC-212) we asked one question: how can AI and hardware come together to build something truly kind?</p>
+        </div>
+      </div>
+
+      <div class="team">
+  <span class="script">Dreamt Up, Wired &amp; Coded by</span>
+  <h2>The Storytellers</h2>
+
+  <div class="cast">
+    <figure>
+      <img src="assets/images/ebad.png" alt="Ebad Naeem" style="display:block;width:118px;height:118px;object-fit:contain;margin:0 auto 12px">
+      <figcaption>Ebad Naeem</figcaption>
+      <svg class="ic a-twinkle"><use href="#i-star"/></svg>
+    </figure>
+    <figure>
+      <img src="assets/images/farhan.png" alt="Farhan Shahid" style="display:block;width:118px;height:118px;object-fit:contain;margin:0 auto 12px">
+      <figcaption>Farhan Shahid</figcaption>
+      <svg class="ic a-twinkle" style="animation-delay:.4s"><use href="#i-star"/></svg>
+    </figure>
+    <figure>
+      <img src="assets/images/khad.png" alt="Khadija Siddiqui" style="display:block;width:118px;height:118px;object-fit:contain;margin:0 auto 12px">
+      <figcaption>Khadija Siddiqui</figcaption>
+      <svg class="ic a-twinkle" style="animation-delay:.8s"><use href="#i-star"/></svg>
+    </figure>
+    <figure>
+      <img src="assets/images/khizer.png" alt="Khizer Kashif" style="display:block;width:118px;height:118px;object-fit:contain;margin:0 auto 12px">
+      <figcaption>Khizer Kashif</figcaption>
+      <svg class="ic a-twinkle" style="animation-delay:1.2s"><use href="#i-star"/></svg>
+    </figure>
+    <figure>
+      <img src="assets/images/noor.png" alt="Noor ul Ain Javaid" style="display:block;width:118px;height:118px;object-fit:contain;margin:0 auto 12px">
+      <figcaption>Noor ul Ain Javaid</figcaption>
+      <svg class="ic a-twinkle" style="animation-delay:1.6s"><use href="#i-star"/></svg>
+    </figure>
+  </div>
+</div>
+  </section>
+
+  <section class="pat-alt" id="problem">
+    <div class="wrap center">
+      <span class="script">The Quiet Trouble</span>
+      <h2>Good Intentions Get Lost in the Noise</h2>
+      <p class="lead" style="max-width:640px;margin:0 auto">Students and older adults juggle stress, low motivation, and forgetting the small things, like water and medicine. Phone reminders are flat, impersonal, and far too easy to swipe away.</p>
+      <div class="grid">
+        <div class="card"><svg class="ic xl a-float"><use href="#i-moon"/></svg><h3>Everyday Stress</h3><p>Long days leave little room to pause and breathe.</p></div>
+        <div class="card"><svg class="ic xl a-drip"><use href="#i-drop"/></svg><h3>Forgotten Habits</h3><p>A sip of water or a pill slips by when it is just another buzz.</p></div>
+        <div class="card"><svg class="ic xl a-sway"><use href="#i-chat"/></svg><h3>Cold, Silent Apps</h3><p>A banner on a screen cannot smile back at you.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pat-sec" id="solution">
+    <div class="wrap split">
+      <div>
+        <span class="script">The Little Helper</span>
+        <h2>A Friendly Presence You Can See, Hear and Touch</h2>
+        <p>Loculie lives on your desk or bedside table. It glows, speaks and tilts its head to get your attention, then waits patiently for you to press “done”. No app to open, no screen to stare at.</p>
+        <p class="lead">Made for students, older adults, caregivers, and anyone who could use a small, warm nudge.</p>
+        <a class="btn warm" href="#shop" data-go="shop">Buy Your Lieli <svg class="ic a-pulse"><use href="#i-heart"/></svg></a>
+      </div>
+      <!-- IMAGE 3 – Loculie in use -->
+      <div class="ph arch" style="min-height:360px">IMAGE 3 · In Use<small>On a desk beside a glass of water</small></div>
+    </div>
+  </section>
+
+  <section class="pat-alt" id="product">
+    <div class="wrap center">
+      <span class="script">Meet Your Lieli</span>
+      <h2>What Loculie Does</h2>
+      <div class="grid">
+        <div class="card"><div class="catbox cat" role="img" aria-label="A cartoon cat chatting"><svg viewBox="0 -24 240 224">
+<g class="bob"><use href="#cat-base" width="200" height="200"/>
+<circle class="a-blink" cx="78" cy="100" r="6" fill="#3d2f2a"/><circle class="a-blink" cx="122" cy="100" r="6" fill="#3d2f2a"/>
+<ellipse class="talk" cx="100" cy="134" rx="9" ry="8" fill="#8a3b3b"/></g>
+<g class="a-float"><rect x="162" y="-16" width="72" height="38" rx="14" fill="#fffcf5" stroke="#3d2f2a" stroke-width="3"/><path d="M176 22l-8 14 22-14z" fill="#fffcf5" stroke="#3d2f2a" stroke-width="3" stroke-linejoin="round"/><text x="198" y="10" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="20" fill="#3d2f2a">Hi!</text></g>
+</svg></div><svg class="ic xl a-twinkle"><use href="#i-star"/></svg><h3>Kind Words</h3><p>Short, warm affirmations and one small action, like a stretch or a sip.</p></div>
+        <div class="card"><div class="catbox cat" role="img" aria-label="A cartoon cat breathing calmly"><svg viewBox="0 0 200 220">
+<circle class="ring" cx="100" cy="112" r="62" fill="none" stroke="#74a36e" stroke-width="3"/>
+<circle class="ring" style="animation-delay:1.5s" cx="100" cy="112" r="62" fill="none" stroke="#74a36e" stroke-width="3"/>
+<circle class="ring" style="animation-delay:3s" cx="100" cy="112" r="62" fill="none" stroke="#74a36e" stroke-width="3"/>
+<g class="chest">
+<g class="tail"><path d="M150 196q38 2 36-40" fill="none" stroke="#3d2f2a" stroke-width="16" stroke-linecap="round"/><path d="M150 196q38 2 36-40" fill="none" stroke="#f3c9a0" stroke-width="8" stroke-linecap="round"/></g>
+<ellipse cx="100" cy="182" rx="54" ry="36" fill="#f3c9a0" stroke="#3d2f2a" stroke-width="4"/>
+<use href="#cat-base" width="200" height="200"/>
+<path d="M68 100q10 9 20 0M112 100q10 9 20 0M92 128q8 7 16 0" fill="none" stroke="#3d2f2a" stroke-width="4" stroke-linecap="round"/>
+</g></svg></div><svg class="ic xl a-breathe"><use href="#i-breath"/></svg><h3>Breathe Together</h3><p>Guided box breathing and 5-4-3-2-1, paced by a softly glowing light.</p></div>
+        <div class="card"><div class="catbox cat" role="img" aria-label="A cartoon cat with a bouncing clock"><svg viewBox="0 0 240 200">
+<g transform="translate(0,26) scale(.82)"><g class="bob" style="animation-delay:-.6s"><use href="#cat-base" width="200" height="200"/>
+<circle class="a-blink" cx="84" cy="100" r="6" fill="#3d2f2a"/><circle class="a-blink" cx="128" cy="100" r="6" fill="#3d2f2a"/>
+<path d="M90 128q12 11 24 0" fill="none" stroke="#3d2f2a" stroke-width="4" stroke-linecap="round"/></g></g>
+<g transform="translate(188,138)"><g class="bounce">
+<circle cx="-19" cy="-33" r="8" fill="#d49a2a" stroke="#3d2f2a" stroke-width="3"/><circle cx="19" cy="-33" r="8" fill="#d49a2a" stroke="#3d2f2a" stroke-width="3"/>
+<circle r="30" fill="#fffcf5" stroke="#3d2f2a" stroke-width="4"/>
+<path d="M0-24v4M0 24v-4M-24 0h4M24 0h-4" stroke="#3d2f2a" stroke-width="3" stroke-linecap="round"/>
+<line x1="0" y1="0" x2="12" y2="6" stroke="#3d2f2a" stroke-width="4" stroke-linecap="round"/>
+<line class="hand" x1="0" y1="0" x2="0" y2="-18" stroke="#c4622d" stroke-width="4" stroke-linecap="round"/>
+<circle r="3.5" fill="#3d2f2a"/></g></g>
+</svg></div><svg class="ic xl a-tick"><use href="#i-clock"/></svg><h3>Gentle Reminders</h3><p>Water and medicine nudges, confirmed with a button. Caregivers can set them online.</p></div>
+        <div class="card"><div class="catbox cat" role="img" aria-label="A cartoon cat changing expressions"><svg viewBox="0 0 200 200">
+<use href="#cat-base" width="200" height="200"/>
+<g class="expr e1"><path d="M68 102q10-12 20 0M112 102q10-12 20 0M88 128q12 12 24 0" fill="none" stroke="#3d2f2a" stroke-width="4" stroke-linecap="round"/></g>
+<g class="expr" style="animation-delay:-6s"><path d="M68 102h20M112 102h20M94 130q6 4 12 0" fill="none" stroke="#3d2f2a" stroke-width="4" stroke-linecap="round"/><text x="150" y="68" font-family="Fraunces,Georgia,serif" font-style="italic" font-size="22" fill="#7b6a60">z</text></g>
+<g class="expr" style="animation-delay:-4s"><circle cx="78" cy="100" r="10" fill="#fff" stroke="#3d2f2a" stroke-width="3"/><circle cx="122" cy="100" r="10" fill="#fff" stroke="#3d2f2a" stroke-width="3"/><circle cx="78" cy="100" r="4.5" fill="#3d2f2a"/><circle cx="122" cy="100" r="4.5" fill="#3d2f2a"/><ellipse cx="100" cy="136" rx="6" ry="8" fill="#8a3b3b"/></g>
+<g class="expr" style="animation-delay:-2s"><path d="M0 8s-9-5-9-11a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6-9 11-9 11z" transform="translate(78,100)" fill="#e48fa0" stroke="#3d2f2a" stroke-width="2"/><path d="M0 8s-9-5-9-11a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6-9 11-9 11z" transform="translate(122,100)" fill="#e48fa0" stroke="#3d2f2a" stroke-width="2"/><path d="M90 128q10 9 20 0" fill="none" stroke="#3d2f2a" stroke-width="4" stroke-linecap="round"/></g>
+</svg></div><svg class="ic xl a-blink"><use href="#i-eyes"/></svg><h3>Expressive Eyes</h3><p>Animated eyes, colour-changing light, a curious head tilt, and a friendly voice.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pat-sec" id="how">
+    <div class="wrap center">
+      <span class="script">How the Magic Works</span>
+      <h2>From Your Voice to a Gentle Reply</h2>
+      <p class="lead" style="max-width:620px;margin:0 auto">Five small steps happen in the blink of an eye, every time you talk to your Lieli.</p>
+      <div class="journey">
+        <div class="stage"><div class="orb"><svg class="ic a-pulse"><use href="#i-mic"/></svg><span class="n">1</span></div><h3>Listen</h3><p>You touch Loculie or simply talk, and its tiny microphone perks up.</p></div>
+        <div class="stage"><div class="orb"><svg class="ic a-float"><use href="#i-chat"/></svg><span class="n">2</span></div><h3>Understand</h3><p>Speech-to-text turns your words into something it can read.</p></div>
+        <div class="stage"><div class="orb"><svg class="ic a-pulse"><use href="#i-shield"/></svg><span class="n">3</span></div><h3>Stay Safe</h3><p>A safety layer checks every request first. Breathing and crisis scripts stay pre-approved.</p></div>
+        <div class="stage"><div class="orb"><svg class="ic a-twinkle"><use href="#i-chip"/></svg><span class="n">4</span></div><h3>Find Kind Words</h3><p>An LLM chooses gentle wording that fits the moment.</p></div>
+        <div class="stage"><div class="orb"><svg class="ic a-blink"><use href="#i-eyes"/></svg><span class="n">5</span></div><h3>Respond</h3><p>Eyes, light, head and voice react together. If the internet drops, built-in messages step in.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pat-alt" id="tech">
+    <div class="wrap split tech-grid">
+      <div class="card">
+        <svg class="ic xl a-twinkle" style="color:var(--terra)"><use href="#i-chip"/></svg>
+        <h3>Under the Hood</h3>
+        <p><strong>AI:</strong> Speech-to-text (Whisper / Vosk), an LLM with a strict safety prompt, Piper or cloud text-to-speech, and a local reminder scheduler.</p>
+        <p><strong>Hardware:</strong> ESP32-S3 · I2S microphone · I2S amplifier + speaker · SSD1306 OLED · WS2812B RGB LED · micro servo · touch / buttons · USB-C power bank.</p>
+      </div>
+      <div class="card">
+        <svg class="ic xl a-pulse" style="color:var(--spring)"><use href="#i-shield"/></svg>
+        <h3>Kind, Safe and Private</h3>
+        <p>Loculie is a wellbeing and reminder companion, not a medical or therapeutic device.</p>
+        <p>It never diagnoses and never advises on medication. It shows a crisis fallback message when needed, and stores no raw audio by default.</p>
+        <p>Grounding and crisis responses are scripted and pre-approved, so your Lieli stays safe and reliable even when the AI service is unavailable.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pat-sec center">
+    <div class="wrap">
+      <div class="divider"><svg class="ic a-twinkle"><use href="#i-star"/></svg><svg class="ic a-twinkle" style="animation-delay:.5s"><use href="#i-heart"/></svg><svg class="ic a-twinkle" style="animation-delay:1s"><use href="#i-star"/></svg></div>
+      <h2>Ready to Meet Your Lieli?</h2>
+      <p class="lead">Choose a colour, a size, and the way it talks to you.</p>
+      <a class="btn warm" href="#shop" data-go="shop">Buy Your Lieli</a>
+    </div>
+  </section>
+
+  <section class="pat-alt center" id="contact">
+    <div class="wrap">
+      <span class="script">Say Hello</span>
+      <h2>Contact Us</h2>
+      <p><team class="loculie_kin"></team>@example.com<br>Department of Mechatronics Engineering, NUST CEME</p>
+    </div>
+  </section>
+</main>
+
+<!-- ============================ SHOP ============================ -->
+<main id="v-shop" class="view">
+  <div class="shop-head">
+    <div class="wrap">
+      <a class="back" href="#home" data-go="home"><svg class="ic a-nudge"><use href="#i-arrow"/></svg> Back to Home</a>
+      <span class="script">Adopt a Lieli</span>
+      <h1 style="font-size:clamp(2rem,5vw,3.2rem)">Choose Your Loculie</h1>
+      <p class="lead" style="margin:0">Make it yours, or keep it simple: a buddy who checks in on you.</p>
+    </div>
+  </div>
+
+  <div class="wrap shop">
+    <div>
+      <div class="opt"><h3>1 · Colour</h3><div class="swatches" id="colors"></div></div>
+      <div class="opt"><h3>2 · Size</h3><div class="choices" id="sizes"></div></div>
+      <div class="opt"><h3>3 · How Should Your Lieli Behave?</h3><div class="choices" id="modes"></div></div>
+
+      <div class="opt" id="custom">
+        <h3><svg class="ic a-pulse" style="color:var(--blossom)"><use href="#i-heart"/></svg> Comfort Settings</h3>
+        <p style="color:var(--muted);font-size:.95rem">Everyone is different. Tell us what helps and your lieli will be set up that way. Sharing a condition is entirely optional.</p>
+        <label for="cond" style="font-weight:700">Settings suited for (optional)</label>
+        <select id="cond">
+          <option>Prefer not to say</option><option>ADHD</option><option>Autism</option><option>Dyslexia</option>
+          <option>Sensory processing differences</option><option>Anxiety-related needs</option><option>Other / I’ll describe below</option>
+        </select>
+        <div class="checks" style="margin-top:16px">
+          <label><input type="checkbox" data-n="Soft voice"> <span><strong>Soft &amp; quiet voice</strong><br><small>Lower volume, slower speech</small></span></label>
+          <label><input type="checkbox" data-n="Calm lights"> <span><strong>Calm lights</strong><br><small>No flashing, dimmer slow-fade LED</small></span></label>
+          <label><input type="checkbox" data-n="Literal wording"> <span><strong>Clear, literal wording</strong><br><small>No idioms or sarcasm</small></span></label>
+          <label><input type="checkbox" data-n="Routine prompts"> <span><strong>Routine &amp; step-by-step prompts</strong><br><small>Repeat reminders, time-blocking</small></span></label>
+          <label><input type="checkbox" data-n="Simple face"> <span><strong>Simple face</strong><br><small>Fewer eye animations</small></span></label>
+          <label><input type="checkbox" data-n="Touch-first"> <span><strong>Touch &amp; button first</strong><br><small>Less need to speak out loud</small></span></label>
+        </div>
+        <label for="note" style="font-weight:700">Anything else your Lieli should know?</label>
+        <input type="text" id="note" placeholder="e.g. Please remind me gently, twice">
+      </div>
+
+      <div class="opt"><h3>4 · Name Your Lieli</h3><input type="text" id="pname" placeholder="e.g. Mochi" maxlength="20"></div>
+    </div>
+
+    <aside class="card sum">
+      <!-- IMAGE 9a / 9b – product preview. Mini shows the "in the pocket" shot, Classic shows the "on the desk" shot;
+           they switch automatically with the size choice. Replace each div's text with an <img>, e.g.
+           <img src="assets/images/loculie-mini-pocket.png" alt="Loculie Mini in a pocket"> and
+           <img src="assets/images/loculie-classic-desk.png" alt="Loculie Classic on a desk"> -->
+      <div class="ph sq prev" id="prev-mini">IMAGE 9a · In the Pocket<small>Mini, pocket-sized</small></div>
+      <div class="ph sq prev on" id="prev-classic">IMAGE 9b · On the Desk<small>Classic, desk buddy</small></div>
+      <h3>Your Order</h3>
+      <dl><dt>Colour</dt><dd id="s-color"></dd><dt>Size</dt><dd id="s-size"></dd><dt>Mode</dt><dd id="s-mode"></dd><dt>Name</dt><dd id="s-name">—</dd></dl>
+      <div id="s-extras" style="font-size:.85rem;color:var(--muted);margin-bottom:12px"></div>
+      <div class="total"><span>Total</span><span id="s-total"></span></div>
+      <button class="btn warm" style="width:100%;justify-content:center" id="order" type="button"><svg class="ic a-pulse"><use href="#i-heart"/></svg> Place My Order</button>
+      <div id="thanks">Thank you! This is a student concept site, so no payment is taken. Your Lieli is imaginary (for now).</div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><svg class="ic a-twinkle" style="color:var(--mustard)"><use href="#i-star"/></svg> Loculie · EC-212 Artificial Intelligence · DE-45 Mechatronics, NUST CEME</p>
+    <p>A wellbeing and reminder companion, not a medical device. It does not diagnose or give medical advice.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
