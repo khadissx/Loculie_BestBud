@@ -61,7 +61,7 @@
     <div class="wrap hero-split">
 
   <!-- LEFT: image (if you already swapped in your own <img>, keep your line instead of this div) -->
-  <div class="ph arch">IMAGE 1 · Hero<small>Loculie render / photo<br>(arched “storybook window”, ≈ 680×800)</small></div>
+  <img src="assets/images/Lieli_Product_Images/Lieli_Desk_Blossom.jpg" alt="PocketPal" style="display:block;width:100%;max-width:340px;margin:0 auto;aspect-ratio:17/20;object-fit:cover;border-radius:999px 999px 22px 22px">
 
   <!-- RIGHT: story -->
   <div class="hero-copy">
@@ -153,7 +153,7 @@
         <a class="btn warm" href="#shop" data-go="shop">Buy Your Lieli <svg class="ic a-pulse"><use href="#i-heart"/></svg></a>
       </div>
       <!-- IMAGE 3 – Loculie in use -->
-      <div class="ph arch" style="min-height:360px">IMAGE 3 · In Use<small>On a desk beside a glass of water</small></div>
+      <img src="assets/images/Lieli_Product_Images/Lieli_Desk_Terracotta_water.jpg" alt="PocketPal on a desk" style="display:block;width:100%;max-width:340px;margin:0 auto;aspect-ratio:17/18;object-fit:cover;border-radius:999px 999px 22px 22px">
     </div>
   </section>
 
@@ -293,12 +293,9 @@
     </div>
 
     <aside class="card sum">
-      <!-- IMAGE 9a / 9b – product preview. Mini shows the "in the pocket" shot, Classic shows the "on the desk" shot;
-           they switch automatically with the size choice. Replace each div's text with an <img>, e.g.
-           <img src="assets/images/loculie-mini-pocket.png" alt="Loculie Mini in a pocket"> and
-           <img src="assets/images/loculie-classic-desk.png" alt="Loculie Classic on a desk"> -->
-      <div class="ph sq prev" id="prev-mini">IMAGE 9a · In the Pocket<small>Mini, pocket-sized</small></div>
-      <div class="ph sq prev on" id="prev-classic">IMAGE 9b · On the Desk<small>Classic, desk buddy</small></div>
+      <div class="ph sq prev on" id="prev-classic" style="position:relative;padding:0;border:0;overflow:hidden">
+  <img id="pal-img" alt="Loculie preview" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .25s">
+</div>
       <h3>Your Order</h3>
       <dl><dt>Colour</dt><dd id="s-color"></dd><dt>Size</dt><dd id="s-size"></dd><dt>Mode</dt><dd id="s-mode"></dd><dt>Name</dt><dd id="s-name">—</dd></dl>
       <div id="s-extras" style="font-size:.85rem;color:var(--muted);margin-bottom:12px"></div>
